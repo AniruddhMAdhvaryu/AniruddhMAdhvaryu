@@ -9,6 +9,7 @@
   <a href="https://canyon-amusement-6b0.notion.site/Synerlytics-Product-Management-Portfolio-440db6e8cd98813dad0ec0be2c9d2f2e" target="_blank"><img src="https://img.shields.io/badge/Synerlytics-PM_Hub_(9_Docs)-F5A39C?style=for-the-badge&logo=notion&logoColor=111827" alt="Synerlytics PM Hub" /></a>
   <a href="https://canyon-amusement-6b0.notion.site/MCPPRO-Product-Management-Portfolio-441db6e8cd988115af27f18736868f84" target="_blank"><img src="https://img.shields.io/badge/MCPPRO-PM_Hub_(12_Artifacts)-A8D7E8?style=for-the-badge&logo=notion&logoColor=111827" alt="MCPPRO PM Hub" /></a>
   <a href="https://canyon-amusement-6b0.notion.site/CattleVision-ATC-Product-Management-Portfolio-309db6e8cd988230bc6701d98c11457c" target="_blank"><img src="https://img.shields.io/badge/CattleVision--ATC-PM_Hub_(9_Docs)-C7F36B?style=for-the-badge&logo=notion&logoColor=111827" alt="CattleVision-ATC PM Hub" /></a>
+  <a href="https://www.linkedin.com/in/aniruddh-m-adhvaryu/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-aniruddh--m--adhvaryu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aniruddhadhvaryum@gmail.com&amp;su=Connecting%20with%20Aniruddh%20M.%20Adhvaryu" target="_blank"><img src="https://img.shields.io/badge/Email-aniruddhadhvaryum%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Aniruddh" /></a>
 </p>
 
@@ -209,9 +210,7 @@
   <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aniruddhadhvaryum@gmail.com&amp;su=Connecting%20with%20Aniruddh%20M.%20Adhvaryu" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;" /></a>
   <a href="https://portfolio-by-ani.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio_OS-portfolio--by--ani.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio OS" /></a>
   <a href="https://github.com/AniruddhMAdhvaryu" target="_blank"><img src="https://img.shields.io/badge/GitHub-AniruddhMAdhvaryu-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <!-- LinkedIn slot: uncomment and replace SLUG with your real LinkedIn profile URL
-  <a href="https://www.linkedin.com/in/SLUG" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;" /></a>
-  -->
+  <a href="https://www.linkedin.com/in/aniruddh-m-adhvaryu/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;" /></a>
 </p>
 
 <p align="center"><sub>Aniruddh M. Adhvaryu · Bengaluru, India · <a href="https://portfolio-by-ani.vercel.app">portfolio-by-ani.vercel.app</a></sub></p>
